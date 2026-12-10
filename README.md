@@ -23,8 +23,7 @@ This project presents an interactive Amazon Prime Video content analysis dashboa
 
 ## Dashboard Preview
 
-Coming Soon!
-
+![Prime Video Dashboard](Prime_Video_Dashboard.png)
 ## Project File
 - Prime Video dashboard.pbix
 
