@@ -1,2 +1,37 @@
-# Prime-Video-Analysis-Dashboard
-Amazon Prime Video content analysis dashboard developed using Microsoft Power BI.
+# Amazon Prime Video Analysis Dashboard
+
+## Project Overview
+
+This project presents an interactive Amazon Prime Video content analysis dashboard developed using Microsoft Power BI. It explores the distribution of movies and TV shows based on genres, ratings, directors, countries and release years.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+
+## Dashboard Features
+- Total Titles
+- Total Ratings
+- Total Genres
+- Total Directors
+- Start Year and End Year
+- Genre-wise Content Analysis
+- Country-wise Content Distribution
+- Movies and TV Shows Analysis
+- Content Ratings Analysis
+- Release Year Analysis
+
+## Dashboard Preview
+
+Coming Soon!
+
+## Project File
+- Prime Video dashboard.pbix
+
+## Key Insights
+
+The dashboard provides an overview of Prime Video's content library through genre, country, rating, director and release-year analysis.
+
+## Conclusion
+
+This project demonstrates data visualization and content analysis using Microsoft Power BI.
