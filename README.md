@@ -29,7 +29,12 @@ This project presents an interactive Amazon Prime Video content analysis dashboa
 
 ## Key Insights
 
-The dashboard provides an overview of Prime Video's content library through genre, country, rating, director and release-year analysis.
+- The dashboard contains approximately 10K titles.
+- The dataset includes 25 content rating categories.
+- Content is classified into 519 genres.
+- The dashboard covers approximately 6K directors.
+- Content distribution can be explored by country, genre, rating and release year.
+- Movies and TV Shows can be analyzed separately.
 
 ## Conclusion
 
